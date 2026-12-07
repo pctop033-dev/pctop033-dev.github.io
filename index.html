@@ -1,42 +1,168 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>
-            Guess The Number V2
-        </title>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<title></title>
+</head>
 
-    </head>
-    
+	
+
+<body style="user-select: none; background-color: #200772">
+	<style>
+		
+		*{
+		position: absolute;
+		user-select: none;
+		
+		
+		}
+		
+		#head{
+			left: -8px;
+			top: -8px;
+			background-color: #876ED7;
+			height: 60px;
+			margin: 0px;
+			font-size: 40px;
+			padding-top: 5px;
+			
+		}
+		
+		
+		
+		
+		#div{
+			background-color: black;
+			width: 100px;
+			height: 50px;
+			
+			top: 60px;
+			left: 200px;
+			
+		}
+		
+		
+		#box{
+			background-color: black;
+			width: 200px; 
+			height: 350px; 
+			top: 130px; 
+			left: 8px; 
+			border-radius: 15px;
+		
+		}
+		
+		#description{
+			
+			background-color: #6A48D7; 
+			width: 180px; 
+			height: 295px; 
+			top: 12px; 
+			left: 10px;
+			border-top-left-radius: 15px; 
+			border-top-right-radius: 15px;
+			
+		}
+		
+		#input{
+			
+			left: 10px; 
+			top: 315px; 
+			width: 176px; 
+			border-radius: 0px; 
+			border-width: 0px;
+			
+			
+			
+			
+		}
+		
+		#mainwindow{
+			top: 100px;
+			left: 500px;
+			width: 600px;
+			height: 400px;
+			background-color: green;
+			
+			
+		}
+		
+		
+		
+	</style>
+	
+	
+	
+	<div id="head">Сайтик</div>
+	
+	
+	
+	<div id="box">
+	
+		<div id = "description">
+			<div style="font-size: 25px">Здесь должно быть описание с сервака</div>
+		</div>
+	
+		<input id="input">
+		<div style="top: 310px; font-size: 20px">а здесь сид</div>
+		</input>
+	
+	</div>
+	
+	<div id="mainwindow">
+	
+		<div style="font-size: 50px; top: 120px; left: 100px"> Здесь планета(ес что это просто временный зеленый цвет) </div>
+	
+	
+	</div>
+	
+	
+	<script>
+		'use strict'
+		
+		
+		let div = document.getElementById("div");
+		let button = document.getElementById("button");
+		let input = document.getElementById("input");
+		
+		const WIDTH = window.screen.width;
+		
+		//делаю из просто div чето типо header(его ширина - ширина экрана)
+		let head = document.getElementById("head");
+		head.style.width = window.screen.width + "px";
+		
+		head.style.paddingLeft = WIDTH / 2 - 60 + "px";
+		
+		
+
+		
+
+		
+		
+		
 
 
-    <body>
-        <input id="input">
-        <button id="submit">Submit</button>
-
-
-
-        <script>
-            let submit = document.getElementById("submit")
-            let url = document.getElementById("input").value
-            
-            submit.addEventListener("click", function(e) {
-                console.log(url)
-                if(url != " ") {
-                    fetch(url, {
-                        method: "POST",
-                        headers: {'Content-Type': 'application/json'},
-                        body: JSON.stringify({ title: 'New Post', body: 'Hello World' })
-                    })
-                } else {
-
-                    alert("enter url")
-                }
-
-
-            })
-
-        </script>
-
-    </body>
-
+	</script>
+	
+	
+	<div hidden>
+	/*
+	.слово 	- по классу
+	#слово	- по id
+	слово	- по типу(div, h1 и тд)
+	*		- ваще всё
+	
+	
+	*/
+	</div>
+	
+	
+	
+	
+	
+	
+</body>
 </html>
+
