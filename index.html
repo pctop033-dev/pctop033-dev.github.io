@@ -9,7 +9,7 @@
 
 	
 
-<body style="user-select: none; background-color: #200772; margin: 0px">
+<body style="user-select: none; background-color: #0C0C14; margin: 0px">
 	<style>
 		
 		*{
@@ -35,7 +35,7 @@
 		
 		
 		#leftwindow{
-			background-color: black;
+			background-color: 100C14;
 			width: 250px; 
 		
 			
@@ -45,23 +45,35 @@
 		.button{
 			
 			top: 230px; 
-			width: 233px; 
-			left: 2px;
+			width: 240px; 
+			height: 52px;
+			left: 10px;
 			
-			background-color: black;
-			color: white;
+			background-color: #0C0C14;
+			color: #646473;
 			
-			border-color: grey;
+			
 			border-radius: 15px; 
+			border-width: 0px;
+			border-color: grey;
+			
+			
+			
+			
+			
+			font-size: 22px; 
+			padding-left: 0px; 
+						
+			
+		}
+		
+		.button:hover{
+		
+			background-color: #24202C;
+			
+			color: #E6E1EB;
 			
 			border-width: 2px;
-			type: text;
-			height: 52px;
-			
-			font-size: 17px; 
-			padding-left: 15px; 
-			left: 5px;			
-			
 		}
 		
 		
@@ -69,11 +81,11 @@
 			
 			
 			top: 560px; 
-			width: 233px; 
-			left: 2px;
+			width: 230px; 
+			left: 5px;
 			
-			background-color: black;
-			color: white;
+			background-color: #18141C;
+			color: grey;
 			
 			border-color: grey;
 			border-radius: 15px; 
@@ -82,7 +94,14 @@
 			type: text;
 			height: 52px;
 			
+			
+			user-select: none;
+			
 			padding-left: 5px;
+			
+			outline: none;
+			
+			autocomplete: none;
 		}
 		
 		
@@ -121,14 +140,16 @@
 	
 	<div id="leftwindow">
 		
-		<img id="logo" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flogodix.com%2Flogo%2F1961522.png&f=1&nofb=1&ipt=76788d45e1c34b4daf4884fab6492d6c2e731617f85ce33a466087681b228804&ipo=images"></img>	
+		<img id="logo" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ffree-png.ru%2Fwp-content%2Fuploads%2F2021%2F11%2Ffree-png.ru-473.png&f=1&nofb=1&ipt=d6ec45d65d94d016254d388ff50615aae3f779917ad5ddad3a69ae3fa4cab6aa&ipo=images"></img>	
 		
+		
+		<div id="border" style="width: 250px; height: 5px; background-color: #302C38; border-radius: 15px; top: 210px"> </div>
 		
 		<button id="research" class="button" > 
 			
 			Исследование
 			
-			<img style="width: 46px; height: 46;top: 0px; left: 10px" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpng.pngtree.com%2Fpng-clipart%2F20190924%2Foriginal%2Fpngtree-planet-earth-icon-design-png-image_4816878.jpg&f=1&nofb=1&ipt=43298bbfc1edad9f4f7cb03a6927fbb09c8f2f9437e1850dcdb0a4116a0e5a02&ipo=images">
+			<img style="width: 46px; height: 46;top: 0px; left: 10px" src="">
 		
 		</button>
 		
@@ -147,6 +168,9 @@
 			<img style="width: 46px; height: 46;top: 0px; left: 10px" src="">
 		
 		</button>
+		
+		<div id="border" style="width: 250px; height: 5px; background-color: #302C38; border-radius: 15px; top: 530px"> </div>
+		
 		
 		<input id="input" placeholder="Введите слово(сид)">			
 		
